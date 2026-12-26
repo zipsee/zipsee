@@ -1,35 +1,38 @@
-# Hi, I'm Dundu Bhargav 👋
+### Bhargav Dundu
 
-### ☁️ AWS Certified Data Engineer | 4+ Years | Glue • EMR • PySpark • Lambda • Athena • S3 • Terraform
+Data engineer, 4+ years at Infosys. Most of that time has gone into AWS data lakes for a
+US asset and wealth management client: Glue and EMR jobs in PySpark, S3 laid out raw →
+curated → consumption, Athena on top, Terraform and Jenkins around it. I also work with
+Databricks and Delta Lake.
 
-AWS Data Engineer with **4+ years at Infosys** building production ETL/ELT pipelines and a multi-layer **S3 data lake** (Raw → Curated → Consumption) for a US asset & wealth management client (BFSI). **Immediate joiner.**
+Client code stays with the client, so the repos here rebuild the same patterns on public
+or synthetic data.
 
-### 📈 Impact
-- ⚡ **25% faster** pipelines by moving heavy Glue jobs to Amazon EMR with Spark tuning
-- 🔎 **30% faster** Athena queries with Hive-style partitioning and Parquet
-- 💰 **~25% AWS cost savings** via EMR right-sizing, Spot Instances and S3 Intelligent-Tiering
-- 🗜️ **~40% less S3 storage** with Parquet/ORC + Snappy
-- 🤖 **~60% less manual work** with event-driven Lambda + S3 + SNS/SQS ingestion
-- ✅ **~99.5% pipeline SLA** with a Python data-quality framework and CloudWatch alarms
-- 🚀 Releases from **weekly to daily** with Terraform/CloudFormation and Jenkins CI/CD
+**Things I've shipped at work**
 
-### 🛠️ Tech Stack
-**AWS:** Glue • EMR • Lambda • S3 • Athena • Glue Data Catalog • Lake Formation • DynamoDB • CloudWatch • SNS • SQS • IAM • Step Functions  
-**Data:** Python • PySpark • Apache Spark • SQL • ETL/ELT • Data Lakes • Incremental Loads • CDC/SCD • Schema Evolution • Data Quality  
-**IaC & CI/CD:** Terraform • CloudFormation • Jenkins • Bitbucket Pipelines • GitHub Actions • Git  
-**Also:** Azure Data Factory • ADLS Gen2 • Databricks • Delta Lake
+- Moved the heaviest Glue jobs to EMR with Spark tuning, about 25% faster end to end
+- Hive-style partitioning plus Parquet cut Athena query times by around 30%
+- EMR right-sizing, Spot and S3 Intelligent-Tiering took roughly 25% off the AWS bill
+- Event-driven ingestion (S3 → Lambda → SNS/SQS) replaced most of a manual daily routine
+- A Python data quality framework with CloudWatch alarms that keeps pipelines near a 99.5% SLA
 
-### 🚀 Featured Projects
-💰 **[AWS End-to-End Financial Data Lake](https://github.com/zipsee/AWS-End-to-End-Data-Engineering-POC_FINICALProject)**  
-`S3 → Glue → EMR/PySpark → Step Functions → Athena`
+**Projects**
 
-🏭 **[AdventureWorks Data Engineering Pipeline](https://github.com/zipsee/Adventure-works-data_engginering_source)**
+- [aws-financial-data-lake](https://github.com/zipsee/aws-financial-data-lake): S3 →
+  Lambda → Step Functions → Glue PySpark → Athena, with quarantine paths and Terraform
+- [api-to-s3-elt](https://github.com/zipsee/api-to-s3-elt): paginated API ingestion into
+  date-partitioned S3 where a rerun overwrites instead of duplicating
+- [dataops-incident-copilot](https://github.com/zipsee/dataops-incident-copilot): pipeline
+  with quality checks and a read-only triage agent (in progress)
+- The full plan is in [data-engineering-portfolio](https://github.com/zipsee/data-engineering-portfolio)
+- Streaming and CDC experiments (Kafka, Flink, Debezium, Airflow) live on my other account,
+  [bhargavdundu90-dev](https://github.com/bhargavdundu90-dev)
 
-🔁 More streaming & CDC projects (Kafka, Flink, Debezium, Airflow): [github.com/bhargavdundu90-dev](https://github.com/bhargavdundu90-dev)
+**Stack:** Python, PySpark, SQL · AWS Glue, EMR, Lambda, S3, Athena, Step Functions,
+Lake Formation · Databricks, Delta Lake · Terraform, Jenkins, GitHub Actions · some Azure
+Data Factory and ADLS
 
-### 🏆 Certifications
-☁️ AWS Certified Data Engineer – Associate  
-☁️ AWS Certified Cloud Practitioner
+AWS Certified Data Engineer – Associate · AWS Certified Cloud Practitioner
 
-### 🤝 Let's Connect
-💼 [LinkedIn](https://www.linkedin.com/in/bhargavdundu/) • 📧 bhargavdundu90@gmail.com
+Open to new roles and available to join immediately.
+[LinkedIn](https://www.linkedin.com/in/bhargavdundu/) · bhargavdundu90@gmail.com
